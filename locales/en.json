@@ -1,0 +1,317 @@
+{
+  "nav": {
+    "home": "Home",
+    "services": "Services",
+    "pricing": "Pricing",
+    "apps": "Apps",
+    "contact": "Contact",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout",
+    "monitor": "Go to Monitor"
+  },
+  "hero": {
+    "slide1": {
+      "badge": "Open Source Security",
+      "subTitle": "Powered by AlienVault & OSSEC",
+      "line1": "OSSIM &",
+      "line2": "OSSEC",
+      "line3": "INTEGRATED SECURITY",
+      "desc": "Complete Visibility. Unified Threat Detection.",
+      "status1": "OSSIM CORE: ONLINE",
+      "status2": "OSSEC AGENT: ACTIVE"
+    },
+    "slide2": {
+      "badge": "Real-time Monitoring",
+      "subTitle": "Advanced Threat Intelligence",
+      "line1": "DETECT",
+      "line2": "ATTACKS",
+      "line3": "REAL-TIME",
+      "desc": "Continuous monitoring. Instant alerts on suspicious activities.",
+      "status1": "INTRUSION: DETECTED",
+      "status2": "FIREWALL: BLOCKING"
+    },
+    "slide3": {
+      "badge": "Asset Management",
+      "subTitle": "Vulnerability Scanning",
+      "line1": "MANAGE",
+      "line2": "ASSETS &",
+      "line3": "VULNERABILITIES",
+      "desc": "Automatically scan and inventory all devices in your system.",
+      "status1": "SCANNING: 192.168.1.0/24",
+      "status2": "VULNERABILITIES: FOUND"
+    },
+    "deploy_btn": "Deploy Now"
+  },
+  "tech_intro": {
+    "title": "The Power of Open Source",
+    "ossim": {
+      "title": "AlienVault OSSIM",
+      "desc": "Open Source Security Information Management (OSSIM) is the world's most widely used open source SIEM. It provides a comprehensive view of network security by integrating multiple security tools into a single platform.",
+      "list": {
+        "asset": "Asset Discovery",
+        "vuln": "Vulnerability Assessment",
+        "threat": "Threat Detection",
+        "siem": "SIEM Event Correlation"
+      }
+    },
+    "ossec": {
+      "title": "OSSEC HIDS",
+      "desc": "OSSEC is a powerful Host-based Intrusion Detection System. It acts as a security camera inside your system, monitoring every suspicious activity.",
+      "list": {
+        "log": "Log Analysis",
+        "integrity": "File Integrity Monitoring",
+        "rootkit": "Rootkit Detection",
+        "response": "Active Response"
+      }
+    }
+  },
+  "features": {
+    "title_1": "Unified Security",
+    "title_2": "Management Capabilities",
+    "asset_discovery": { "title": "Asset Discovery", "desc": "Automatically detect and inventory active devices in your network." },
+    "vuln_assessment": { "title": "Vulnerability Assessment", "desc": "Scan and identify potential security vulnerabilities to patch them in time." },
+    "intrusion_detection": { "title": "Intrusion Detection", "desc": "Detect network attacks (NIDS) and host intrusions (HIDS) in real-time." },
+    "behavior_monitoring": { "title": "Behavioral Monitoring", "desc": "Monitor network traffic and system behavior to detect anomalies." },
+    "siem": { "title": "SIEM & Correlation", "desc": "Collect and analyze logs from multiple sources to correlate discrete events." },
+    "file_integrity": { "title": "File Integrity Monitoring", "desc": "Monitor unauthorized changes to critical system files (OSSEC)." }
+  },
+  "mobile": {
+    "badge": "Available on iOS & Android",
+    "title_1": "Security Monitoring",
+    "title_2": "Right in your pocket",
+    "desc": "Don't miss any critical alerts. With OWP Security Mobile app, you receive instant notifications about threats, monitor system status, and respond to incidents anytime, anywhere.",
+    "features": {
+      "realtime": "Real-time Attack Alerts (Push Notification)",
+      "dashboard": "System Health Summary Dashboard",
+      "ticket": "Quick Support Ticket Management",
+      "2fa": "Built-in 2FA Authentication"
+    },
+    "mockup": {
+      "alert_title": "CRITICAL ALERT",
+      "alert_msg": "Intrusion Detected: SQL Injection attempt on Server DB-01",
+      "btn_block": "Block IP",
+      "btn_investigate": "Investigate",
+      "threats": "Threats",
+      "agents": "Agents",
+      "online": "Online",
+      "recent": "Recent Activity"
+    }
+  },
+  "team": {
+    "title": "Operational Team",
+    "subtitle": "Development Team",
+    "intro": "Research and development group for internal data threat protection system using AlienVault OSSIM and OSSEC technologies.",
+    "members": [
+      { "name": "Nguyễn Hùng Cường", "role": "Student", "desc": "A team of 5 members researched and developed an internal data threat protection system AlienVault OSSIM." },
+      { "name": "Lê Văn Khánh", "role": "Student", "desc": "A team of 5 members researched and developed an internal data threat protection system AlienVault OSSIM." },
+      { "name": "Văn Trung Hiếu", "role": "Student", "desc": "A team of 5 members researched and developed an internal data threat protection system AlienVault OSSIM." },
+      { "name": "Trần Văn Quang", "role": "Student", "desc": "A team of 5 members researched and developed an internal data threat protection system AlienVault OSSIM." },
+      { "name": "Phùng Hoàng Long", "role": "Security Researcher", "desc": "A team of 5 members researched and developed an internal data threat protection system AlienVault OSSIM." }
+    ]
+  },
+  "pricing": {
+    "title": "Service Pricing",
+    "subtitle": "Choose the right security solution",
+    "month": "/ month",
+    "contact": "Contact",
+    "basic": {
+      "name": "Basic",
+      "desc": "Basic monitoring solution for small businesses or Startups.",
+      "btn": "Register Basic"
+    },
+    "advanced": {
+      "name": "Advanced",
+      "desc": "Comprehensive solution for medium businesses requiring compliance.",
+      "recommended": "Recommended",
+      "btn": "Register Advanced"
+    },
+    "enterprise": {
+      "name": "Enterprise",
+      "desc": "Outsourced SOC service for large corporations.",
+      "btn": "Contact Sales"
+    },
+    "feat": {
+      "host_monitoring": "Host Monitoring (OSSEC Agent)",
+      "realtime_detection": "Real-time Intrusion Detection",
+      "log_30": "30 Days Log Retention",
+      "email_alert": "Email Alerts",
+      "monthly_report": "Monthly Security Report",
+      "siem": "AlienVault OSSIM SIEM",
+      "log_12m": "12 Months Log Retention",
+      "app_alert": "Mobile App & Telegram Alerts",
+      "compliance": "Compliance Reports (PCI DSS, ISO)",
+      "vuln_scan": "Weekly Vulnerability Scan",
+      "support_85": "8/5 Technical Support",
+      "siem_cluster": "High Performance SIEM Cluster",
+      "soc_247": "24/7 SOC Tier 1/2/3 Monitoring",
+      "log_unlimited": "Unlimited Log Retention",
+      "forensic": "Incident Response & Forensics",
+      "threat_intel": "Threat Intelligence",
+      "pentest": "Periodic Penetration Testing",
+      "custom_dash": "Custom Dashboard & Reports",
+      "sla": "99.9% SLA Commitment"
+    }
+  },
+  "contact": {
+    "title": "Contact Us",
+    "subtitle": "24/7 Support",
+    "office_title": "Office Information",
+    "address_label": "Address",
+    "address_value": "Tech Security Bldg, Hi-Tech Park, Thu Duc City, HCMC",
+    "hotline_label": "Hotline",
+    "hotline_sub": "Emergency Tech Support (24/7)",
+    "email_label": "Email",
+    "consult_title": "Need Solution Consulting?",
+    "consult_desc": "Our expert team is ready to analyze your business security needs and propose the optimal OSSIM/OSSEC solution.",
+    "form": {
+      "title": "Send Message",
+      "name": "Full Name",
+      "name_placeholder": "Enter your name",
+      "email": "Business Email",
+      "email_placeholder": "name@company.com",
+      "msg": "Support Request",
+      "msg_placeholder": "Describe your request regarding OSSIM or OSSEC deployment...",
+      "btn": "Send Request",
+      "success": "Thank you for contacting us! We will respond as soon as possible."
+    }
+  },
+  "cta": {
+    "slogan_top": "We delivering the best security solutions",
+    "title": "Don't be an easy target",
+    "tags": {
+      "log": "Log Analysis",
+      "malware": "Malware Detection",
+      "compliance": "Compliance",
+      "alert": "Real-time Alerting"
+    }
+  },
+  "footer": {
+    "col1": {
+      "title": "Contact & Partnership",
+      "phone": "Phone:",
+      "hotline": "Hotline:",
+      "email": "Email:",
+      "address": "Address:",
+      "address_val": "No. 1, Pham Van Bach, Yen Hoa Ward, Cau Giay Dist, Hanoi.",
+      "app_title": "OWP Security App",
+      "download_on": "Download on"
+    },
+    "col2": {
+      "title": "Information",
+      "about": "About Us",
+      "packages": "Service Packages",
+      "payment": "Payment Methods",
+      "privacy": "Privacy Policy & Terms",
+      "deploy_guide": "Deployment Guide",
+      "faq": "FAQs",
+      "terms": "Terms of Use"
+    },
+    "col3": {
+      "title": "Customers",
+      "partner_login": "Partner Login",
+      "account": "Account",
+      "ticket": "Submit Support Ticket",
+      "incidents": "Incident List",
+      "maintenance": "Maintenance History",
+      "partner_program": "OWP Partner Program"
+    },
+    "col4": {
+      "title": "Subscribe to Email",
+      "placeholder": "Your Email",
+      "license": "Business License No. 0107641285 issued by Hanoi Department of Planning and Investment on 21/11/2016",
+      "access_info": "You are accessing OWP Security Version 21T82024 with IP:",
+      "copyright": "© 2023 OWP Security. All rights reserved."
+    }
+  },
+  "auth": {
+    "login": {
+      "title": "Login",
+      "subtitle": "Access OWP Security System",
+      "demo": "Demo: admin@gmail.com / 123456",
+      "email_ph": "Email Address",
+      "pass_ph": "Password",
+      "btn": "Login",
+      "processing": "Processing...",
+      "no_account": "Don't have an account?",
+      "register_now": "Register now",
+      "error": "Login failed. Please check your email and password."
+    },
+    "register": {
+      "title": "Register",
+      "subtitle": "Create new account",
+      "name_label": "Full Name",
+      "name_ph": "Full Name",
+      "email_label": "Email Address",
+      "email_ph": "Email Address",
+      "pass_label": "Password",
+      "pass_ph": "Password",
+      "confirm_pass_label": "Confirm Password",
+      "confirm_pass_ph": "Confirm Password",
+      "btn": "Create Account",
+      "processing": "Registering...",
+      "has_account": "Already have an account?",
+      "login_now": "Login",
+      "error_match": "Passwords do not match.",
+      "error_fail": "Registration failed. Try again later."
+    }
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "welcome": "Welcome back,",
+    "stats": {
+      "threats_blocked": "Threats Blocked",
+      "uptime": "Server Uptime",
+      "active_users": "Active Users",
+      "traffic": "Network Traffic"
+    },
+    "chart": {
+      "title": "Weekly Security Statistics",
+      "detected": "Detected",
+      "processed": "Processed"
+    },
+    "install": {
+      "title": "Agent Installation Guide",
+      "step1": "1. Select Operating System",
+      "step1_windows": "Windows Agent",
+      "step1_linux": "Linux Agent (Debian/RHEL)",
+      "step1_macos": "macOS Agent",
+      "step2": "2. Installation Steps",
+      "windows": {
+        "s1_title": "Download Installer",
+        "s1_desc": "Download Windows Installer (.exe)",
+        "s2_title": "Install & Configure",
+        "s2_desc": "Run .exe file, when asked for Manager IP, enter:",
+        "s2_copied": "Copied to clipboard!",
+        "s3_title": "Enter Authentication Key",
+        "s3_desc": "Open 'Manage Agent', select Import Key and paste:"
+      },
+      "linux": {
+        "s1_title": "Install Agent Package (Terminal)",
+        "s2_title": "Import Key & Connect",
+        "desc_import": "# Run command to import key:",
+        "desc_config": "# Configure Server IP:",
+        "desc_restart": "# Restart Service:"
+      },
+      "macos": {
+        "msg": "macOS installation package is being updated",
+        "sub": "Please contact technical support for manual installation.",
+        "btn": "Contact Support"
+      }
+    },
+    "mobile": {
+      "title": "Download Mobile App",
+      "desc": "Install OWP Security on your phone to receive real-time alerts and monitor system status anywhere.",
+      "download_on": "Download on the",
+      "get_it": "GET IT ON"
+    },
+    "profile": {
+      "title": "Detailed Information",
+      "desc": "Personal information and account configuration.",
+      "name": "Full Name",
+      "email": "Email",
+      "role": "Role",
+      "id": "Account ID"
+    }
+  }
+}

@@ -1,0 +1,214 @@
+{
+  "nav": {
+    "home": "Trang chủ",
+    "services": "Dịch vụ",
+    "pricing": "Bảng giá",
+    "apps": "Ứng dụng",
+    "contact": "Liên hệ",
+    "login": "Đăng nhập",
+    "register": "Đăng ký",
+    "logout": "Đăng xuất",
+    "dashboard": "Bảng điều khiển"
+  },
+  "hero": {
+    "deploy_btn": "TRIỂN KHAI NGAY",
+    "slide1": {
+      "badge": "Bảo mật Mã nguồn mở",
+      "subTitle": "Sức mạnh từ AlienVault & OSSEC",
+      "line1": "OSSIM &",
+      "line2": "OSSEC",
+      "line3": "BẢO MẬT TÍCH HỢP",
+      "desc": "Tầm nhìn toàn diện. Phát hiện mối đe dọa thống nhất. Giám sát toàn bộ hạ tầng.",
+      "status1": "OSSIM CORE: ONLINE",
+      "status2": "OSSEC AGENT: ACTIVE"
+    },
+    "slide2": {
+      "badge": "Giám sát Thời gian thực",
+      "subTitle": "Tình báo mối đe dọa nâng cao",
+      "line1": "PHÁT HIỆN",
+      "line2": "TẤN CÔNG",
+      "line3": "NGAY LẬP TỨC",
+      "desc": "Giám sát liên tục. Cảnh báo tức thì các hành vi đáng ngờ và bất thường.",
+      "status1": "XÂM NHẬP: PHÁT HIỆN",
+      "status2": "TƯỜNG LỬA: ĐANG CHẶN"
+    },
+    "slide3": {
+      "badge": "Quản lý Tài sản",
+      "subTitle": "Quét lỗ hổng bảo mật",
+      "line1": "QUẢN LÝ",
+      "line2": "TÀI SẢN &",
+      "line3": "LỖ HỔNG",
+      "desc": "Tự động quét và kiểm kê toàn bộ thiết bị. Tìm điểm yếu trước khi hacker tìm thấy.",
+      "status1": "QUÉT: 192.168.1.0/24",
+      "status2": "LỖ HỔNG: ĐÃ TÌM THẤY"
+    }
+  },
+  "tech_intro": {
+    "title": "Sức mạnh của Mã nguồn mở",
+    "ossim": {
+      "title": "AlienVault OSSIM",
+      "desc": "Nền tảng SIEM mã nguồn mở phổ biến nhất thế giới. Cung cấp cái nhìn toàn diện về an ninh mạng bằng cách tích hợp nhiều công cụ bảo mật vào một nơi.",
+      "list": [
+        "Khám phá tài sản (Asset Discovery)",
+        "Đánh giá lỗ hổng (Vulnerability Assessment)",
+        "Phát hiện mối đe dọa (Threat Detection)",
+        "Tương quan sự kiện (SIEM Correlation)"
+      ]
+    },
+    "ossec": {
+      "title": "OSSEC HIDS",
+      "desc": "Hệ thống phát hiện xâm nhập máy chủ mạnh mẽ. Hoạt động như một camera an ninh bên trong hệ thống, giám sát mọi hành vi đáng ngờ và thay đổi tập tin.",
+      "list": [
+        "Phân tích nhật ký (Log Analysis)",
+        "Giám sát toàn vẹn tệp (File Integrity)",
+        "Phát hiện Rootkit",
+        "Phản ứng chủ động (Active Response)"
+      ]
+    }
+  },
+  "team": {
+    "title": "Đội ngũ vận hành",
+    "subtitle": "Đội ngũ phát triển",
+    "intro": "Nhóm nghiên cứu và phát triển hệ thống bảo vệ dữ liệu nội bộ sử dụng công nghệ AlienVault OSSIM và OSSEC.",
+    "members": [
+      { "name": "Nguyễn Hùng Cường", "role": "Trưởng nhóm", "desc": "Nghiên cứu kiến trúc AlienVault OSSIM và tích hợp hệ thống." },
+      { "name": "Lê Văn Khánh", "role": "Backend Developer", "desc": "Chuyên về Python/FastAPI và xây dựng hệ thống Backend bảo mật." },
+      { "name": "Văn Trung Hiếu", "role": "Frontend Developer", "desc": "Thiết kế giao diện UI/UX và phát triển ứng dụng React." },
+      { "name": "Trần Văn Quang", "role": "Kỹ sư DevOps", "desc": "Triển khai hạ tầng mạng, quản lý server và bảo mật hệ thống." },
+      { "name": "Phùng Hoàng Long", "role": "Chuyên viên Bảo mật", "desc": "Nghiên cứu luật OSSEC và các mẫu hình tấn công." }
+    ]
+  },
+  "pricing": {
+    "title": "Bảng Giá Dịch Vụ",
+    "subtitle": "Chọn giải pháp phù hợp với bạn",
+    "contact": "Liên hệ",
+    "month": "tháng",
+    "year": "năm",
+    "basic": {
+      "btn": "Đăng ký ngay",
+      "name": "GÓI CƠ BẢN",
+      "features": [
+        "Giám sát Host cơ bản (OSSEC)",
+        "Lưu trữ Log trong 30 ngày",
+        "Cảnh báo qua Email",
+        "Dashboard theo dõi tiêu chuẩn",
+        "Hỗ trợ kỹ thuật (Giờ hành chính)"
+      ]
+    },
+    "pro": {
+      "btn": "Đăng ký ngay",
+      "name": "GÓI CHUYÊN NGHIỆP",
+      "features": [
+        "Bao gồm tính năng Cơ bản",
+        "Giám sát nâng cao",
+        "Hỗ trợ ưu tiên",
+        "Báo cáo hàng tuần"
+      ]
+    },
+    "premium": {
+      "btn": "Đăng ký ngay",
+      "name": "GÓI CAO CẤP",
+      "features": [
+        "Bao gồm tính năng Chuyên nghiệp",
+        "Phát hiện mối đe dọa bằng AI",
+        "Hỗ trợ 24/7",
+        "Cảnh báo thời gian thực"
+      ]
+    },
+    "vip": {
+      "btn": "Đăng ký ngay",
+      "name": "GÓI VIP",
+      "features": [
+        "Giám sát toàn diện (Host & Network)",
+        "Phân tích hành vi (AI Detection)",
+        "Lưu trữ Log 12 tháng",
+        "Cảnh báo tức thì (Email/SMS/Telegram)",
+        "Hỗ trợ kỹ thuật 24/7 (Ưu tiên)",
+        "Báo cáo an ninh hàng tháng",
+        "Quét lỗ hổng định kỳ"
+      ]
+    },
+    "enterprise": {
+      "btn": "LIÊN HỆ TƯ VẤN",
+      "price": "Liên hệ",
+      "name": "DOANH NGHIỆP",
+      "features": [
+        "Hệ thống SIEM/SOC riêng biệt",
+        "Đội ngũ chuyên gia trực chiến 24/7",
+        "Điều tra & Phản ứng sự cố (IR) không giới hạn",
+        "Cam kết chất lượng dịch vụ (SLA) 99.9%",
+        "Báo cáo tuân thủ chuẩn quốc tế (ISO/PCI-DSS)",
+        "Hỗ trợ On-site tận nơi"
+      ]
+    }
+  },
+  "contact": {
+    "title": "Liên hệ với chúng tôi",
+    "subtitle": "Hỗ trợ 24/7",
+    "office_title": "Thông tin văn phòng",
+    "address_label": "Địa chỉ",
+    "address_value": "Tòa nhà FPT Polytechnic, Trịnh Văn Bô, Hà Nội.",
+    "hotline_label": "Hotline",
+    "hotline_sub": "Hỗ trợ kỹ thuật khẩn cấp (24/7)",
+    "email_label": "Email",
+    "consult_title": "Bạn cần tư vấn giải pháp?",
+    "consult_desc": "Liên hệ ngay để được tư vấn lộ trình triển khai OSSIM hoặc OSSEC phù hợp.",
+    "form": {
+      "title": "Gửi tin nhắn",
+      "name": "Họ và tên",
+      "name_placeholder": "Nhập tên của bạn",
+      "email": "Email doanh nghiệp",
+      "email_placeholder": "name@company.com",
+      "msg": "Nội dung cần hỗ trợ",
+      "msg_placeholder": "Mô tả yêu cầu của bạn...",
+      "btn": "Gửi tin nhắn",
+      "success": "Đã gửi tin nhắn thành công!"
+    }
+  },
+  "auth": {
+    "login_required": "Bạn cần đăng nhập để đăng ký. Chuyển đến trang đăng nhập?",
+    "login": {
+      "title": "Đăng Nhập",
+      "subtitle": "Truy cập hệ thống quản trị",
+      "demo": "Tài khoản mẫu: khach1@gmail.com / 123456",
+      "email_ph": "Địa chỉ Email",
+      "pass_ph": "Mật khẩu",
+      "btn": "Đăng Nhập",
+      "processing": "Đang xử lý...",
+      "no_account": "Chưa có tài khoản?",
+      "register_now": "Đăng ký ngay",
+      "error": "Đăng nhập thất bại. Vui lòng kiểm tra lại thông tin."
+    },
+    "register": {
+      "title": "Đăng Ký",
+      "subtitle": "Tạo tài khoản mới",
+      "name_label": "Họ tên",
+      "name_ph": "Nhập họ và tên",
+      "email_label": "Email",
+      "email_ph": "Địa chỉ Email",
+      "pass_label": "Mật khẩu",
+      "pass_ph": "Nhập mật khẩu",
+      "confirm_pass_label": "Xác nhận mật khẩu",
+      "confirm_pass_ph": "Nhập lại mật khẩu",
+      "btn": "Tạo tài khoản",
+      "processing": "Đang tạo...",
+      "has_account": "Đã có tài khoản?",
+      "login_now": "Đăng nhập",
+      "error_match": "Mật khẩu không khớp",
+      "error_fail": "Đăng ký thất bại"
+    }
+  },
+  "footer": {
+    "col1": {
+      "title": "AVOS Security",
+      "desc": "Nhà cung cấp giải pháp bảo mật mã nguồn mở hàng đầu Việt Nam."
+    },
+    "col2": {
+      "title": "Liên kết",
+      "about": "Về chúng tôi",
+      "services": "Dịch vụ",
+      "blog": "Tin tức"
+    },
+    "copyright": "© 2025 AVOS Security. Bảo lưu mọi quyền."
+  }
+}
